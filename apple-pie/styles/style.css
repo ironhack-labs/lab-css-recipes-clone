@@ -30,6 +30,7 @@ text-align: center;
 h1{
   color: white;
   padding-top: 250px;
+  
 }
 
 h2{
@@ -61,6 +62,10 @@ ul li::before{
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    padding: 200px;
+
+    font-size: 80px;
+    color: white;
 }
 
 #header-text{
@@ -81,12 +86,21 @@ ul li::before{
   
 }
 
+.info-img img{
+  width: 350px;
+  
+}
+
 .directions-section{
  padding: 40px 100px 40px 100px;
 }
 
 ol{
     
-    padding-left: 20px;
+    padding-left: 30px;
     font-size: large;
+}
+
+ol li{
+  margin-bottom: 5px;
 }
