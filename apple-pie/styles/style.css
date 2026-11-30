@@ -17,7 +17,7 @@ body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 
 /*  Set the font */
 body {
-  font-family: "Helvetica", sans-serif;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
 }
 
 /* STYLES */
@@ -26,18 +26,21 @@ body {
 p{
 text-align: center;
 
+
 }
 
 h2{
   
-  padding-top: 20px;
-  padding-bottom: 20px;
+  font-weight: 200;
+  margin-top: 40px;
+  margin-bottom: 20px;
   
 }
 
 ul{
     list-style: none;
-    padding-left: 0;
+    padding-left: 10px;
+    font-size: large;
 }
 
 ul li::before{
@@ -50,22 +53,24 @@ ul li::before{
 
 #header-img{
   width : 100%;
- 
-  
+   
 }
+
+
 
 #header-text{
   margin: 0 auto;
-  padding: 20px;
-  font-size: large;
-  width: 50%;
+  padding: 20px 40px 20px 100px;
+  font-size: x-large;
+  
+  margin-top: 20px;
   
 }
 
 
 .ingredients-section{
-  
- padding: 40px;
+  padding: 40px 100px 40px 100px;
+
 }
 
 .info-img{
@@ -73,11 +78,15 @@ ul li::before{
   
 }
 
-.info-img img{
-  width: 25%;
-}
+
 
 
 .directions-section{
- padding: 40px;
+ padding: 40px 100px 40px 100px;
+}
+
+ol{
+    
+    padding-left: 20px;
+    font-size: large;
 }
