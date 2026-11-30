@@ -23,6 +23,11 @@ body {
 /* STYLES */
 /* Write your CSS below */
 
+p{
+text-align: center;
+
+}
+
 .header-section{
   text-align: center;
 }
@@ -39,17 +44,23 @@ body {
   
 }
 
-p{
-text-align: center;
 
+
+.ingredients-section{
+
+ padding: 40px;
+}
+
+.info-img{
+  text-align: center;
 }
 
 
-ingredients-section{
- text-align: center ;
+#coocking-info-img{
+  text-align: center;
 }
 
 
 .directions-section{
-
+text-align: center ;
 }
