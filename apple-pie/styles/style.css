@@ -23,8 +23,33 @@ body {
 /* STYLES */
 /* Write your CSS below */
 
+.header-section{
+  text-align: center;
+}
 
+#header-img{
+  width : 100%;
+  
+}
+
+#header-text{
+  padding: 20px;
+  font-size: large;
+  margin: 20px 40px;
+  
+}
 
 p{
 text-align: center;
+
+}
+
+
+ingredients-section{
+ text-align: center ;
+}
+
+
+.directions-section{
+
 }
