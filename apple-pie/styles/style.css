@@ -22,3 +22,58 @@ body {
 
 /* STYLES */
 /* Write your CSS below */
+.header {
+    background-image: url(../images/apple-pie.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 250px;
+    height: 600px;  /* shorter */
+    margin: 70px;
+    text-align: center;
+    h1 {
+      color: white;
+      font-size: 100px;
+    }
+  }
+  .recipe {
+    width: 60%;
+    padding: 40px;
+    margin: 0 auto;
+    ul {
+    list-style-type: "- ";}
+    .description {
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+      font-weight: lighter;
+    }
+    img {
+  display: block;
+  width: 350px;
+  max-width: 100%;
+  margin: 20px auto;
+  
+  }
+  } 
+    
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+    h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    li {
+      margin-bottom: 5px;
+      margin-left: 20;
+      margin-right: 20px;
+      width: 70%;
+      
+    }
+    ul {padding-left: 40px;}
+    ol {padding-left: 40px;} 
+    
+    
+  
+  
